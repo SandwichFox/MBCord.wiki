@@ -5,9 +5,9 @@ MBCord is designed to be ran on the SAME computer as your Discord Desktop Client
 ### Setup:
 
 Upon the first startup of the app, you will be brought to a window containing any servers that were automatically discovered. If no servers are found, this dialog will not appear.
-<!---
+
 ![Server Discovery Modal](https://i.imgur.com/va5RpAQ.png)
---->
+
 Select your server, then click enter. If your server is not found for one reason or another, maybe it's a remote server, click "I don't see mine" to manually enter your server address.
 
 After finishing this, you will be brought to the main configuration page.
