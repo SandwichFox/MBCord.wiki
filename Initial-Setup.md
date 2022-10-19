@@ -12,7 +12,7 @@ Select your server, then click enter. If your server is not found for one reason
 
 After finishing this, you will be brought to the main configuration page.
 
-![Configuration Window](https://i.imgur.com/HIxKxKn.png)
+![Configuration Window](https://i.imgur.com/PesmN2l.png)
 
 Fill out the server details and your login credentials, and hit save!
 
