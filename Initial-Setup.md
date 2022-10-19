@@ -16,4 +16,4 @@ After finishing this, you will be brought to the main configuration page.
 
 Fill out the server details and your login credentials, and hit save!
 
-[Next Page (Additional Options)](https://github.com/oonqt/MBCord/wiki/Additional-Options)
+[Next Page (Additional Options)](https://github.com/SandwichFox/MBCord/wiki/Additional-Options)
