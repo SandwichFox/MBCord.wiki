@@ -24,7 +24,7 @@ Normally, the rich presence card on your profile shows the time remaining for vi
 
 Clicking this will bring up a window containing all of your libraries with switches next to them. Switching a switch to on for a library will ignore said library and will NOT set it as your status under any circumstance.
 
-![Ignored Libraries Window](https://i.memester.xyz/u/e9m.png)
+![Ignored Libraries Window](https://i.imgur.com/qnGenIF.png)
 
 ### Check for Updates
 
